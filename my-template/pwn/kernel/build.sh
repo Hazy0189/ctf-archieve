@@ -31,3 +31,11 @@ fi
 # sudo guestmount -a "$FILE.qcow2" -i --rw $DIR
 # sudo mv exploit $DIR/.
 # sudo guestunmount $DIR
+
+# If rootfs.iso
+# ISO is read-only, so never write into the mounted ISO
+# mount -o loop,ro "$FILE.iso" $DIR
+# cp "$DIR"/bzImage "$DIR"/rootfs.cpio.gz .    # adjust paths
+# umount $DIR
+# # update rootfs.cpio.gz via the cpio branch above, then boot directly:
+# qemu-system-x86_64 -kernel bzImage -initrd rootfs.cpio.gz -nographic

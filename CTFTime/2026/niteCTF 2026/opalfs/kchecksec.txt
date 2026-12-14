@@ -1,0 +1,63 @@
+gef> kchecksec
+-------------------------------------------------- Kernel information --------------------------------------------------
+Kernel version                          : 6.18.67
+Kernel cmdline                          : console=ttyS0 quiet loglevel=3 kaslr pti=on oops=panic panic=-1 panic_on_warn=1
+Kernel base (heuristic)                 : 0xffffffff97c00000
+Kernel base (_stext from kallsyms)      : 0xffffffff97c00000
+-------------------------------------------------- Register settings --------------------------------------------------
+Write Protection (CR0 bit 16)           : Enabled
+PAE (CR4 bit 5)                         : Enabled (NX is supported)
+SMEP (CR4 bit 20)                       : Enabled
+SMAP (CR4 bit 21)                       : Enabled
+CET (CR4 bit 23)                        : Disabled
+--------------------------------------------------- Memory settings ---------------------------------------------------
+CONFIG_RANDOMIZE_BASE (KASLR)           : Enabled (`kaslr_*`: Found, nokaslr is not in cmdline)
+CONFIG_FG_KASLR (FGKASLR)               : Unknown
+CONFIG_MODULE_FG_KASLR (FGKASLR)        : Unknown
+CONFIG_MITIGATION_PAGE_TABLE_ISOLATION (KPTI): Enabled (pti=on is in cmdline)
+RWX kernel page                         : Not found
+------------------------------------------------------ Allocator ------------------------------------------------------
+Allocator                               : SLUB
+CONFIG_SLAB_FREELIST_HARDENED           : Enabled (offsetof(kmem_cache, random): 0xc0)
+CONFIG_SLAB_VIRTUAL                     : Disabled (slub_tlbflush_worker: Not found)
+--------------------------------------------------- Security Module ---------------------------------------------------
+SELinux                                 : Disabled (selinux_init: Found, selinux_state: Not initialized)
+SMACK                                   : Unsupported (smack_init: Not found)
+AppArmor                                : Unsupported (apparmor_init: Not found)
+TOMOYO                                  : Unsupported (tomoyo_init: Not found)
+Yama (ptrace_scope)                     : Unsupported (yama_init: Not found)
+Integrity (IMA/EVM)                     : Unsupported (integrity_iintcache_init: Not found)
+LoadPin                                 : Unsupported (loadpin_init: Not found)
+SafeSetID                               : Unsupported (safesetid_security_init: Not found)
+Lockdown                                : Unsupported (lockdown_lsm_init: Not found)
+BPF                                     : Unsupported (bpf_lsm_init: Not found)
+Landlock                                : Unsupported (landlock_init: Not found)
+Linux Kernel Runtime Guard (LKRG)       : Disabled (Not loaded)
+------------------------------------------------ Dangerous system call ------------------------------------------------
+vm.unprivileged_userfaultfd             : Unknown (vm.unprivileged_userfaultfd: Not found)
+kernel.unprivileged_bpf_disabled        : Enabled (kernel.unprivileged_bpf_disabled: 2)
+kernel.kexec_load_disabled              : Disabled (kernel.kexec_load_disabled: 0)
+------------------------------------------------------ namespaces ------------------------------------------------------
+user.max_user_namespaces                : 821
+user.max_pid_namespaces                 : 821
+user.max_uts_namespaces                 : 821
+user.max_ipc_namespaces                 : 821
+user.max_net_namespaces                 : 821
+user.max_mnt_namespaces                 : 821
+user.max_cgroup_namespaces              : 821
+user.max_time_namespaces                : 821
+kernel.unprivileged_userns_clone        : Unknown (kernel.unprivileged_userns_clone: Not found, Only present in debian-based environments)
+kernel.userns_restrict                  : Unknown (kernel.userns_restrict: Not found, Only present in ALT-linux-based environments)
+-------------------------------------------------------- Other --------------------------------------------------------
+CONFIG_KALLSYMS_ALL                     : Enabled (modprobe_path: Found)
+CONFIG_IKCONFIG                         : Disabled (ikconfig_init: Not found)
+CONFIG_DEBUG_INFO_BTF                   : Disabled (__start_BTF: Not found)
+CONFIG_RANDSTRUCT                       : Disabled (ksysctl was successful)
+CONFIG_STATIC_USERMODEHELPER            : Enabled (call_usermodehelper_setup uses static path)
+CONFIG_STACKPROTECTOR                   : Enabled (offsetof(task_struct, stack_canary): 0x5d8)
+CONFIG_HARDENED_USERCOPY                : Enabled (__check_heap_object: Found)
+CONFIG_FUSE_FS                          : Disabled (fuse module: Not found)
+KADR (kallsyms)                         : Enabled (kernel.kptr_restrict: 2, kernel.perf_event_paranoid: 2)
+KADR (dmesg)                            : Enabled (kernel.dmesg_restrict: 1)
+vm.mmap_min_addr                        : 0x10000
+Supported system call                   : x64, x86(compat)
